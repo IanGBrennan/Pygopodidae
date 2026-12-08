@@ -24,3 +24,11 @@ colors_red <- ramp_red(100)
 
 # 3. Plot the colors to view them
 image(1:200, 1, as.matrix(1:200), col = c(rev(colors_blu),colors_red), xlab = "", ylab = "", xaxt = "n", yaxt = "n")
+
+new.cols <- c(rev(col.ramp.blu(99)), "lightGrey", col.ramp.red(99))
+scales::show_col(new.cols)
+
+
+
+
+
